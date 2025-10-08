@@ -1,0 +1,25 @@
+# === FRONTEND ===
+frontend/node_modules/
+frontend/.parcel-cache/
+frontend/dist/
+frontend/coverage/
+
+# === BACKEND ===
+backend/node_modules/
+backend/dist/
+backend/build/
+backend/.env
+backend/*.log
+
+# === Common System Files ===
+.DS_Store
+Thumbs.db
+
+# === Logs ===
+*.log
+
+# === OS / IDE / Editor Files ===
+*.swp
+*.swo
+.idea/
+.vscode/
